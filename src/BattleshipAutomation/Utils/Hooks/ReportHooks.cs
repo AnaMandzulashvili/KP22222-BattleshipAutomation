@@ -43,7 +43,6 @@ public static class ReportHooks
             Reporter.LogStep(Status.Fail, $"{stepType} {stepText}<br>{scenarioContext.TestError.Message}");
         }
     }
-
     private static void TryCaptureScreenshot()
     {
         if (!AqualityServices.IsBrowserStarted)

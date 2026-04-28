@@ -11,17 +11,13 @@ public sealed class GameScreen : BaseScreen, IGameScreen
 {
     private new static readonly ILogger Logger = LogManager.GetCurrentClassLogger();
 
-    private const string RivalCellSelector =
-        "div.battlefield.battlefield__rival .battlefield-cell-content";
-
+    private const string RivalCellSelector = "div.battlefield.battlefield__rival .battlefield-cell-content";
     private const string DoneClass = "__done";
     private const string HitClass = "__hit";
     private const string MissClass = "__miss";
-
     private readonly int _boardSize;
 
-    public GameScreen(int boardSize)
-        : base(By.TagName("body"), "Game Screen")
+    public GameScreen(int boardSize) : base(By.TagName("body"), "Game Screen")
     {
         _boardSize = boardSize;
     }

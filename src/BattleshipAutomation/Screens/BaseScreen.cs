@@ -8,6 +8,5 @@ public abstract class BaseScreen : Form
     protected BaseScreen(By locator, string name) : base(locator, name)
     {
     }
-
     public abstract bool IsPageContentDisplayed();
 }

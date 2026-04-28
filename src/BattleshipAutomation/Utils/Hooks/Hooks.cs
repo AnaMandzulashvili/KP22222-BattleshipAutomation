@@ -14,7 +14,6 @@ public sealed class Hooks
 
     private readonly ScenarioContext _scenarioContext;
     private readonly GameSettings _settings;
-
     public Hooks(ScenarioContext scenarioContext, GameSettings settings)
     {
         _scenarioContext = scenarioContext;

@@ -13,8 +13,7 @@ public sealed class SetupScreen : BaseScreen, ISetupScreen
 
     private readonly TimeoutSettings _timeouts;
 
-    public SetupScreen(TimeoutSettings timeouts)
-        : base(By.TagName("body"), "Setup Screen")
+    public SetupScreen(TimeoutSettings timeouts) : base(By.TagName("body"), "Setup Screen")
     {
         _timeouts = timeouts;
     }
@@ -52,8 +51,6 @@ public sealed class SetupScreen : BaseScreen, ISetupScreen
 
     public void StartGameWithRandomOpponent()
     {
-        // Neutralise the href so clicking the <a> tag does not trigger a page navigation —
-        // Chrome 147 hangs waiting for renderer ACK whenever an <a> element navigates.
         AqualityServices.Browser.ExecuteScript(
             $"document.querySelector(\"a.{RandomOpponentClass}\").href='javascript:void(0)'");
         RandomOpponentLink.JsClick();
